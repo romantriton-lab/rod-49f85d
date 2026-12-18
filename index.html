@@ -27,6 +27,7 @@
       <div class="heading">
         <h1 id="title">Родословная Дарьи Борисовой</h1>
         <div class="subtitle"><i></i>Линия Маргариты Зенгер<i></i></div>
+        <p class="hint">Нажмите на имя — откроется рассказ и документы</p>
       </div>
       <div id="map" role="region" aria-label="Древо семьи. Нажмите на имя, чтобы открыть историю." tabindex="0">
         <div id="canvas"></div>
@@ -37,7 +38,7 @@
         <button data-icon="plus" aria-label="Увеличить древо" title="Увеличить" id="more"></button>
         <button data-icon="fit" aria-label="Показать всё древо" title="Показать всё древо" id="fit"></button>
       </div>
-      <button id="guide" data-icon="info">Как читать древо</button>
+      <button id="guide" data-icon="info">Как читать<span class="roomy">древо</span></button>
     </section>
     <section id="page-story" class="page" hidden>
       <h1>Семейная хроника</h1>
@@ -50,7 +51,9 @@
       <div class="subtitle"><i></i>Из семейного исследования<i></i></div>
       <div id="types" class="filters"></div>
       <div id="gallery"></div>
-      <details><summary>Архивные шифры и источники</summary><div id="sources"></div></details>
+      <details><summary>Архивные шифры и источники</summary>
+        <p class="explain">Метрические книги хранятся в Центральном государственном архиве Москвы, их сканы можно найти в Яндекс Архиве. Шифр показывает, где лежит запись: ф. — фонд, оп. — опись, д. — дело, с. — номер скана.</p>
+        <div id="sources"></div></details>
     </section>
     <section id="page-about" class="page prose" hidden>
       <h1>О семье</h1>
@@ -80,7 +83,7 @@
       <button data-icon="plus" id="in" aria-label="Увеличить документ"></button>
       <button class="close" data-icon="x" aria-label="Закрыть документ"></button>
     </div>
-    <div id="stage"><img id="image" alt=""></div>
+    <div id="stage"><img id="image" alt=""><p id="scanState" role="status" hidden></p></div>
     <div id="caption"></div>
   </dialog>
 </body>
