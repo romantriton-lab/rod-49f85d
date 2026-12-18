@@ -357,8 +357,13 @@ const events=[
   ['1910–1917','Адреса семьи в Москве','Где жили Зенгеры по справочникам «Вся Москва».','moskva'],
   ['1913','Смерть Николая Леонидовича','14 мая Николай Зенгер умер от воспаления лёгких. Ему было 37 лет.','nikolay',11],
   ['1914','Имя Маргариты в метрической книге','В апрельской записи Маргарита названа крёстной.','margarita',22],
-  ['Без даты','Из Москвы на Урал','Рассказ семьи о переезде Борисовых и о семейном древе — по всей видимости, работе бабушки Нины.','borisovy']
+  ['Без даты','Из Москвы на Урал','По рассказу семьи, Борисовы жили в Москве, их «раскулачили», и семья уехала на Урал начинать с нуля. Семейное древо — по всей видимости, работа бабушки Нины.','borisovy'],
+  ['2008','Алиса','Родилась дочь Дарьи и Романа Борисовых.','alisa'],
+  ['2012','Вячеслав','Родился сын Дарьи и Романа Борисовых.','vyacheslav'],
+  ['2016','Алёна','Родилась дочь Дарьи и Романа Борисовых.','alyona']
 ]
+// События со слов семьи: серая точка и фильтр «Рассказы семьи».
+const isFamilyEvent=id=>id==='borisovy'||people[id]?.source==='borisovy'
 const listLink=(id,title,sub='')=>`<a class="item" href="#${id}">${people[id]?face(people[id]):icon('book')}<span>${title}<small>${sub}</small></span>${icon('right')}</a>`
 const thumb=s=>`<a class="thumb" href="#scan/${s.index+1}"><img loading="lazy" src="${s.thumb}" alt=""><small>${s.year}</small><span>${s.name}</span></a>`
 function filters(id,choices,render) {
@@ -375,8 +380,9 @@ filters('types',['Все · '+scans.length,'Рождения','Венчания'
   $('gallery').innerHTML=allScans.map(n=>scans[n-1]).filter(s=>!i||s.kind===kind).map(thumb).join('')
 })
 filters('periods',['Все события','До 1900','С 1900','Рассказы семьи'],i=>{
-  $('timeline').innerHTML=events.filter(([year])=>!i||i===(year==='Без даты'?3:parseInt(year)<1900?1:2))
-    .map(([year,title,text,id,n])=>`<article><time>${year}</time><div><h3><a href="#${id}">${title} ${icon('right')}</a></h3><p>${text}</p>${n?`<a href="#scan/${n}" class="inline">${icon('book')} Смотреть документ</a>`:''}</div></article>`).join('')
+  const fits=(year,id)=>!i||(i===3?isFamilyEvent(id):year!=='Без даты'&&i===(parseInt(year)<1900?1:2))
+  $('timeline').innerHTML=events.filter(([year,,,id])=>fits(year,id))
+    .map(([year,title,text,id,n])=>`<article${isFamilyEvent(id)?' class="fam"':''}><time>${year}</time><div><h3><a href="#${id}">${title} ${icon('right')}</a></h3><p>${text}</p>${n?`<a href="#scan/${n}" class="inline">${icon('book')} Смотреть документ</a>`:''}</div></article>`).join('')
 })
 for (const key of ['intro','tasks','words','sources']) $(key).innerHTML=archive[key]
 $('essays').innerHTML=listLink('borisovy','Борисовы','По семейному древу и рассказам семьи')+

@@ -119,6 +119,7 @@ summary{padding:18px 0;font-weight:bold}
 #timeline article>div:before{content:"";position:absolute;top:6px;left:-6px;background:var(--paper);width:8px;height:8px;border:2px solid #a87b3a;border-radius:50%}
 h3{font-size:24px;margin:26px 0 12px}
 #timeline h3{margin:0 0 10px}
+#timeline .fam>div:before{border-color:#88867d;background:#88867d}
 #timeline p{color:#514e43}
 .inline,.actions button,.primary{display:inline-flex;align-items:center;gap:8px}
 .inline{font-size:16px;margin-top:4px;color:#865b27;min-height:44px}
