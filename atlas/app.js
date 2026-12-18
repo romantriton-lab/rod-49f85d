@@ -23,7 +23,17 @@ function person(id, name, portrait, detail, kin, child, source=id, full) {
 }
 person('darya','Дарья Борисова',3,'','Дарья','','borisovy','Дарья Борисова')
 person('maxim','Максим Борисов',2,'Отец Дарьи','Отец','darya','borisovy','Максим Борисов')
-person('anna','Анна',3,'Сестра Дарьи','Сестра','darya','borisovy','Анна')
+person('anna','Анна Коломыц',3,'Сестра Дарьи','Сестра','darya','borisovy','Анна Коломыц')
+person('roman','Роман Борисов',2,'Муж Дарьи','Муж','darya','borisovy','Роман Борисов')
+person('alisa','Алиса',3,'род. 2008','Дочь','darya','borisovy','Алиса')
+person('vyacheslav','Вячеслав',2,'род. 2012','Сын','darya','borisovy','Вячеслав')
+person('alyona','Алёна',3,'род. 2016','Дочь','darya','borisovy','Алёна')
+person('pavel','Павел Коломыц',2,'Муж Анны','Муж сестры','anna','borisovy','Павел Коломыц')
+person('danil','Данил',2,'Сын Анны','Племянник','anna','borisovy','Данил')
+person('alina','Алина',3,'Жена Данила','Жена племянника','danil','borisovy','Алина')
+person('evelina','Эвелина',3,'Дочь Анны','Племянница','anna','borisovy','Эвелина')
+person('lera','Лера',3,'Дочь Анны','Племянница','anna','borisovy','Лера')
+person('nikolay-k','Николай',2,'Сын Анны','Племянник','anna','borisovy','Николай')
 person('yuri','Юрий Борисов',0,'Дедушка Дарьи','Дедушка','maxim','borisovy','Юрий Борисов')
 person('nelli','Нелли',1,'Бабушка Дарьи','Бабушка','maxim','borisovy','Нелли')
 person('natalya','Наталья',3,'Сестра Максима','Тётя','maxim','borisovy','Наталья')
@@ -96,6 +106,30 @@ function draw(aim='start') {
     lines.push(`<path d="${d}" ${uncertain?'stroke-dasharray="5 5"':''}/>`)
     if(!uncertain) lines.push(`<circle cx="${target}" cy="${joint}" r="4"/>`)
   }
+  // Одна линия от родителя расходится к двум детям в следующем ряду.
+  function fork(from,a,b,top) {
+    const joint=top+ch+(pitch-ch)/2, radius=9
+    lines.push(`<path d="M${from} ${top+ch}V${joint}M${a} ${top+pitch}V${joint+radius}q0 -${radius} ${radius} -${radius}H${b-radius}q${radius} 0 ${radius} ${radius}V${top+pitch}"/>`)
+    lines.push(`<circle cx="${from}" cy="${joint}" r="4"/>`)
+  }
+  const kidHeight=44, kidGap=8
+  function kid(id,left,top,width,mate=false) {
+    const p=people[id]
+    rows.push(`<a href="#${id}" data-id="${id}" aria-label="${p.full}, ${p.kin}" class="kid${mate?' mate':''}${width<cw?' half':''}" style="top:${top}px;left:${left}px;width:${width}px;height:${kidHeight}px"><strong>${mate?'+ ':''}${p.name}</strong>${p.detail.startsWith('род.')?`<small>${p.detail}</small>`:''}</a>`)
+  }
+  // Семья одним столбцом: человек, супруг на закладке и дети списком. Возвращает нижний край.
+  function household(id,mate,kids,x,top) {
+    node(id,x,top)
+    rows.push(`<a href="#${mate}" class="spouse" style="top:${top+ch-3}px;left:${x}px;width:${cw}px">+ ${people[mate].name}</a>`)
+    const first=top+ch+56, step=kidHeight+kidGap, half=(cw-6)/2
+    lines.push(`<path d="M${x} ${top+ch+38}V${first+(kids.length-1)*step}"/>`)
+    kids.forEach((entry,i)=>{
+      const [child,partner]=[].concat(entry)
+      kid(child,x-cw/2,first+i*step,partner?half:cw)
+      if(partner) kid(partner,x+3,first+i*step,half,true)
+    })
+    return first+kids.length*step-kidGap
+  }
   function pair(a,b,top) {
     node(a,L,top);node(b,R,top);link(L,R,top,mid)
   }
@@ -125,6 +159,7 @@ function draw(aim='start') {
   pair('nikolay','neonila',y);y+=pitch
   node('margarita',mid,y,true)
   const focus=y
+  let last=y+ch, family=0
   if(younger) {
     link(mid,mid,y,mid,true)
     y+=pitch
@@ -132,12 +167,12 @@ function draw(aim='start') {
     link(mid,mid,y,mid)
     y+=pitch
     node('maxim',mid,y,true)
-    link(mid,mid,y,mid)
+    fork(mid,L,R,y)
     y+=pitch
-    node('darya',mid,y,true)
-  }
-  const last=y+ch
-  lines.push(`<path d="M${mid} ${last}v24" stroke-dasharray="4 4"/>`)
+    family=y
+    last=Math.max(household('anna','pavel',[['danil','alina'],'evelina','lera','nikolay-k'],L,y),
+      household('darya','roman',['alisa','vyacheslav','alyona'],R,y))
+  } else lines.push(`<path d="M${mid} ${last}v24" stroke-dasharray="4 4"/>`)
   toggle('younger',mid,last+24,younger?'К Маргарите':'К Дарье Борисовой',younger)
   graphWidth=w
   graphHeight=last+72
@@ -149,7 +184,7 @@ function draw(aim='start') {
   base=Math.min(map.clientWidth/w, compact ? 1.13 : 1.08, Math.max(minimum,(map.clientHeight-8)/((narrow?1:2)*pitch+60+ch+72)))
   scale=aim==='fit'?Math.min(base,(map.clientHeight-10)/graphHeight):base
   dx=0
-  dy=aim==='end'?-(graphHeight*scale):aim==='focus'?-(focus-pitch-60)*scale:0
+  dy=aim==='family'?-(family-pitch*.45)*scale:aim==='focus'?-(focus-pitch-60)*scale:0
   paint()
 }
 canvas.onclick=e=>{
@@ -157,13 +192,13 @@ canvas.onclick=e=>{
   if(!key)return
   if(key==='older') older=!older
   if(key==='younger') younger=!younger
-  draw(key==='older'?'start':younger?'end':'focus')
+  draw(key==='older'?'start':younger?'family':'focus')
 }
 $('less').onclick=()=>magnify(scale-base*.15)
 $('more').onclick=()=>magnify(scale+base*.15)
 $('scale').onclick=()=>{older=false; younger=false;draw()}
 $('fit').onclick=()=>{older=true;younger=true;draw('fit')}
-new ResizeObserver(()=>requestAnimationFrame(()=>draw(younger?'end':'start'))).observe(map)
+new ResizeObserver(()=>requestAnimationFrame(()=>draw(younger?'family':'start'))).observe(map)
 map.onwheel=e=>{
   e.preventDefault()
   if(e.ctrlKey||e.metaKey) magnify(scale*Math.exp(-e.deltaY*.01),e.clientX-map.clientWidth/2,e.clientY-map.getBoundingClientRect().top)
@@ -319,7 +354,7 @@ function find() {
 }
 function guide(){
   paper.innerHTML=`<h2 id="panelTitle">Как читать древо</h2><div class="prose">
-    <p>В центре — Маргарита Зенгер, прабабушка Дарьи по семейному древу. Выше расположены её родители и их предки. Кнопка «К Дарье Борисовой» раскроет следующие поколения.</p>
+    <p>В центре — Маргарита Зенгер, прабабушка Дарьи по семейному древу. Выше расположены её родители и их предки. Кнопка «К Дарье Борисовой» раскроет следующие поколения — до Дарьи, её сестры Анны и их детей.</p>
     <p>Выберите имя, чтобы прочитать историю, увидеть родственные связи и открыть документы. Братьев, сестёр и супругов можно найти в карточках и через поиск.</p>
     <p>Перетаскивайте схему пальцем или мышью. Разведите два пальца, чтобы увеличить её. Кнопка ${icon('fit')} показывает все поколения, а нажатие на процент возвращает исходный вид.</p>
     <p class="note">${familyNote} Этот переход отмечен пунктиром.</p>
@@ -334,7 +369,8 @@ function trail(p) {
 function showPerson(id) {
   const p=people[id], src=p?.source||id, card=cards[src], {html,docs}=articles[src]
   const path=trail(p)
-  const spouses={nikolay:'neonila',neonila:'nikolay',leonid:'anastasia',anastasia:'leonid',olga:'eduard',eduard:'olga',margarita:'alexander',alexander:'margarita',yuri:'nelli',nelli:'yuri'}
+  const spouses={nikolay:'neonila',neonila:'nikolay',leonid:'anastasia',anastasia:'leonid',olga:'eduard',eduard:'olga',margarita:'alexander',alexander:'margarita',yuri:'nelli',nelli:'yuri',
+    darya:'roman',roman:'darya',anna:'pavel',pavel:'anna',danil:'alina',alina:'danil'}
   const relatives=entries.filter(x=>x.child===id || x.id===spouses[id])
   const link=x=>`<a href="#${x.id}">${x.name}</a>`
   const kin=path.length>1?`<div class="kin">${path.slice(0,-1).map(link).join(' → ')} → <b>${p.name}</b></div>`:''

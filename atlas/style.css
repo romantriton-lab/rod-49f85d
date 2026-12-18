@@ -249,3 +249,15 @@ textarea{resize:vertical}
 .overview .branch{font-size:24px;height:46px}
 .overview .spouse{font-size:19px;line-height:21px;padding:3px 4px 1px}
 .overview .lines{stroke-width:3}
+
+.kid{position:absolute;display:flex;align-items:center;justify-content:center;gap:9px;padding:0 8px;border:1px solid #c6ae86;border-radius:10px;background:#fffcf4;box-shadow:0 2px 6px #55320c0d;font-size:18px;line-height:1.1;white-space:nowrap}
+.kid strong{font-family:var(--title);letter-spacing:-.3px}
+.kid small{font-size:14px;color:var(--muted)}
+.kid.mate{background:#f7f1e4}
+.kid.half{padding:0 4px}
+.narrow .kid{font-size:16.5px}
+@media(hover:hover){
+  .kid:hover{border-color:#8c6b38;background:#e8eada}
+}
+#canvas.overview .kid strong{font-size:21px}
+#canvas.overview .kid.half strong{font-size:18px}
