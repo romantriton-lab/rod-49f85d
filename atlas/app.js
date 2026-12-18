@@ -532,7 +532,7 @@ const drafts={
 function add(id){
   const name=people[id]?.full||cards[id].title
   paper.innerHTML=`<h2 id="panelTitle">Дополнить историю</h2><h3>${name}</h3>
-    <p class="note">Сведения собирает Роман Борисов, муж Дарьи: он проверяет присланное и вносит на сайт. Сайт сам ничего не отправляет — напишите здесь, нажмите «Скопировать текст» и вставьте его в сообщение Роману. Фотографии приложите к тому же сообщению.</p>
+    <p class="note">Заметили, что что-то не так, или знаете больше? Просто напишите Дарье — как вам удобно. Фотографии документов и снимков присылайте ей же. Ниже можно заранее набросать текст и скопировать его в сообщение.</p>
     <form><label>Ваше имя и родство<input name="author" autocomplete="name"></label>
     <label>Что добавить или исправить<textarea name="story" required rows="5"></textarea></label>
     <label>Как с вами связаться (по желанию)<input name="contact"></label>
@@ -544,7 +544,7 @@ function add(id){
     e.preventDefault()
     const {author,story,contact}=Object.fromEntries(new FormData(form))
     if(!story.trim()){$('copied').textContent='Напишите, что хотите добавить.';return}
-    copy([name,author,story,contact].filter(Boolean).join('\n\n'),$('copied'),'Текст скопирован. Передайте его Роману.')
+    copy([name,author,story,contact].filter(Boolean).join('\n\n'),$('copied'),'Текст скопирован. Отправьте его Дарье.')
   }
 }
 
