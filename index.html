@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Родословная Дарьи Борисовой</title>
+<style>
+@font-face { font-family: "Old Standard TT"; font-weight: 400; font-display: swap; src: url(fonts/old-standard-tt-cyrillic-400-normal.woff2) format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Old Standard TT"; font-weight: 400; font-display: swap; src: url(fonts/old-standard-tt-latin-400-normal.woff2) format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122; }
+@font-face { font-family: "Old Standard TT"; font-weight: 700; font-display: swap; src: url(fonts/old-standard-tt-cyrillic-700-normal.woff2) format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Old Standard TT"; font-weight: 700; font-display: swap; src: url(fonts/old-standard-tt-latin-700-normal.woff2) format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122; }
+@font-face { font-family: "Old Standard TT"; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/old-standard-tt-cyrillic-400-italic.woff2) format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Old Standard TT"; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/old-standard-tt-latin-400-italic.woff2) format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122; }
+@font-face { font-family: "PT Sans"; font-weight: 400; font-display: swap; src: url(fonts/pt-sans-cyrillic-400-normal.woff2) format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "PT Sans"; font-weight: 400; font-display: swap; src: url(fonts/pt-sans-latin-400-normal.woff2) format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122; }
+@font-face { font-family: "PT Sans"; font-weight: 700; font-display: swap; src: url(fonts/pt-sans-cyrillic-700-normal.woff2) format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "PT Sans"; font-weight: 700; font-display: swap; src: url(fonts/pt-sans-latin-700-normal.woff2) format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122; }
+
+:root {
+  --paper: #eef1ec;
+  --sheet: #ffffff;
+  --ink: #17222b;
+  --ink-soft: #4a5761;
+  --rule: #c3cbc4;
+  --book: #1e5b45;
+  --book-wash: #eaf3ee;
+  --print: #a06a0c;
+  --print-wash: #fbf4e3;
+  --memory: #6e7479;
+  --memory-wash: #f3f4f3;
+  --stamp: #453a86;
+  --stamp-wash: #ecebf6;
+  --display: "Old Standard TT", Georgia, "Times New Roman", serif;
+  --text: "PT Sans", "Segoe UI", Roboto, Arial, sans-serif;
+  --dur: 240ms;
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.55 var(--text); }
+[hidden] { display: none !important; }
+a { color: var(--stamp); }
+:focus-visible { outline: 3px solid var(--stamp); outline-offset: 2px; }
+button { font: inherit; color: inherit; }
+
+.page { max-width: 760px; margin: 0 auto; padding: 28px 16px 64px; }
+
+.head { text-align: center; padding-bottom: 20px; border-bottom: 3px double var(--ink); }
+.head h1 { font: 400 clamp(32px, 8.4vw, 54px)/1.08 var(--display); margin: 0; letter-spacing: -0.01em; }
+.head .lede { font: italic 400 clamp(17px, 4.4vw, 21px)/1.35 var(--display); color: var(--ink-soft); margin: 12px auto 0; max-width: 30em; }
+
+.how { margin: 18px 0 6px; text-align: center; font-size: 16px; color: var(--ink-soft); }
+.legend { list-style: none; margin: 10px 0 26px; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 18px; font-size: 14.5px; color: var(--ink-soft); }
+.legend li { display: flex; align-items: center; gap: 7px; }
+.legend i { width: 22px; height: 14px; border-radius: 3px; border: 2px solid var(--book); background: var(--book-wash); }
+.legend .lg-pub i { border-color: var(--print); background: var(--print-wash); }
+.legend .lg-fam i { border: 2px dashed var(--memory); background: var(--memory-wash); }
+
+/* древо */
+.tree { display: flex; flex-direction: column; align-items: center; }
+.branches { display: grid; grid-template-columns: 1fr 1fr; gap: 0 12px; width: 100%; }
+.branch { display: flex; flex-direction: column; align-items: center; }
+.branch-name { font: italic 400 19px/1.2 var(--display); color: var(--ink-soft); margin: 0 0 10px; text-align: center; min-height: 2.4em; display: flex; align-items: flex-end; }
+.stem { display: block; width: 2px; height: 16px; background: var(--ink); flex: none; }
+.stem-dashed { background: none; border-left: 2px dashed var(--memory); }
+.stem-grow { flex: 1 0 0; height: auto; }
+.join { width: 100%; height: 18px; padding: 0 25%; }
+.join::before { content: ""; display: block; height: 100%; border: 2px solid var(--ink); border-top: 0; margin: 0 -1px; }
+.trunk { display: flex; flex-direction: column; align-items: center; width: 100%; max-width: 440px; }
+.tree-note { font: italic 400 16px/1.3 var(--display); color: var(--ink-soft); text-align: center; margin: 6px 0; }
+.tree-note-gap { margin: 14px 0 12px; max-width: 22em; }
+
+.node { display: block; width: 100%; text-align: center; text-decoration: none; color: var(--ink); background: var(--book-wash); border: 2px solid var(--book); border-radius: 7px; padding: 9px 8px 10px; transition: transform var(--dur) var(--ease), box-shadow var(--dur) var(--ease); }
+.node-pub { background: var(--print-wash); border-color: var(--print); }
+.node-fam { background: var(--memory-wash); border: 2px dashed var(--memory); }
+.node:hover { transform: translateY(-2px); box-shadow: 0 6px 0 -3px rgba(23, 34, 43, 0.18); }
+.node:active { transform: translateY(0); box-shadow: none; }
+.node span { display: block; }
+.node .n { font: 700 17px/1.18 var(--display); }
+.node .d { font-size: 13.5px; line-height: 1.3; color: var(--ink-soft); margin-top: 4px; }
+.node .plus { font-size: 14px; line-height: 1.3; margin-top: 5px; }
+.trunk .node .n { font-size: 20px; }
+.trunk .node .d { font-size: 14.5px; }
+.trunk .node .plus { font-size: 15px; }
+
+/* разделы под древом */
+.block { margin-top: 44px; }
+.block > h2 { font: 400 28px/1.15 var(--display); margin: 0 0 12px; }
+.block p { margin: 0 0 12px; max-width: 38em; }
+.block ul, .block ol { margin: 0 0 12px; padding-left: 22px; max-width: 38em; }
+.block li { margin-bottom: 8px; }
+
+.ask { background: var(--stamp-wash); border-radius: 10px; padding: 22px 18px 20px; }
+.ask > h2 { color: var(--stamp); }
+.btn { display: inline-block; border: 0; border-radius: 8px; background: var(--stamp); color: #fff; font: 700 17px/1.2 var(--text); padding: 14px 20px; cursor: pointer; text-decoration: none; text-align: center; }
+.btn:hover { background: #372e6e; }
+.btn-quiet { background: none; color: var(--stamp); box-shadow: inset 0 0 0 2px var(--stamp); }
+.btn-quiet:hover { background: var(--stamp-wash); }
+
+.more { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
+.more li { margin: 0; border-bottom: 1px solid var(--rule); }
+.more a { display: block; padding: 12px 2px; text-decoration: none; color: var(--ink); }
+.more a:hover .more-name { color: var(--stamp); }
+.more-name { display: block; font: 700 19px/1.2 var(--display); }
+.more-what { display: block; font-size: 15px; color: var(--ink-soft); margin-top: 2px; }
+
+details { border-top: 1px solid var(--rule); }
+details:last-of-type { border-bottom: 1px solid var(--rule); }
+summary { cursor: pointer; padding: 14px 2px; font: 400 22px/1.2 var(--display); }
+details > :not(summary) { margin-left: 2px; }
+details > :last-child { margin-bottom: 18px; }
+
+.src-table { font-size: 15px; border-top: 1px solid var(--rule); margin-bottom: 14px; }
+.src-row { display: grid; grid-template-columns: 4.4em 1fr; gap: 0 10px; padding: 8px 0; border-bottom: 1px solid var(--rule); }
+.src-year { font-weight: 700; }
+.src-ref { grid-column: 2; color: var(--ink-soft); font-size: 14px; }
+
+.foot { margin-top: 44px; font-size: 14.5px; color: var(--ink-soft); }
+
+/* карточка */
+dialog { border: 0; padding: 0; color: var(--ink); }
+dialog::backdrop { background: rgba(23, 34, 43, 0.5); }
+.card { position: fixed; inset: auto 0 0 0; margin: 0; width: 100%; max-width: none; height: 92dvh; max-height: 92dvh; background: var(--sheet); border-radius: 14px 14px 0 0; overflow: hidden; }
+.card[open] { display: flex; flex-direction: column; animation: sheet-up var(--dur) var(--ease); }
+@keyframes sheet-up { from { transform: translateY(40px); opacity: 0; } }
+@keyframes sheet-side { from { transform: translateX(40px); opacity: 0; } }
+.card-bar { flex: none; display: flex; justify-content: flex-end; padding: 8px 8px 0; }
+.close { border: 0; background: none; cursor: pointer; font: 700 16px/1 var(--text); color: var(--ink-soft); padding: 12px 14px; border-radius: 8px; }
+.close:hover { background: var(--paper); color: var(--ink); }
+.card-scroll { flex: 1; overflow-y: auto; overscroll-behavior: contain; padding: 0 18px 24px; }
+.card-foot { flex: none; padding: 12px 18px calc(12px + env(safe-area-inset-bottom)); border-top: 1px solid var(--rule); background: var(--sheet); }
+.card-foot .btn { width: 100%; }
+
+.card h2 { font: 700 clamp(26px, 6.6vw, 34px)/1.12 var(--display); margin: 0 0 8px; }
+.years { margin: 0 0 6px; font-size: 17px; color: var(--ink-soft); }
+.mark { display: inline-block; font-size: 14px; font-weight: 700; line-height: 1.25; padding: 3px 9px; border-radius: 4px; color: var(--book); background: var(--book-wash); }
+.mark-pub { color: #7c5207; background: var(--print-wash); }
+.mark-fam { color: #4e5357; background: var(--memory-wash); box-shadow: inset 0 0 0 1px var(--rule); }
+.card-body { margin-top: 18px; }
+.card-body p { margin: 0 0 13px; }
+.card-body .sub { margin-top: 26px; padding-top: 18px; border-top: 3px double var(--rule); }
+.card-body h3 { font: 700 23px/1.18 var(--display); margin: 0 0 6px; }
+.sub-years { color: var(--ink-soft); }
+.sub-years .mark { margin-left: 4px; }
+figure { margin: 22px 0 0; }
+.scan { display: block; width: 100%; padding: 0; border: 1px solid var(--rule); border-radius: 6px; background: var(--paper); cursor: zoom-in; overflow: hidden; }
+.scan img { display: block; width: 100%; height: auto; }
+figcaption { font-size: 15px; line-height: 1.45; color: var(--ink-soft); margin-top: 8px; }
+
+/* форма */
+.form label { display: block; font-weight: 700; margin: 18px 0 6px; }
+.form .hint { display: block; font-weight: 400; font-size: 15px; color: var(--ink-soft); }
+.form input[type=text], .form textarea { width: 100%; font: inherit; color: var(--ink); background: var(--sheet); border: 2px solid var(--rule); border-radius: 8px; padding: 12px; }
+.form input[type=text]:focus, .form textarea:focus { border-color: var(--stamp); outline: none; }
+.form textarea { min-height: 150px; resize: vertical; }
+.form .file-input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.form .file-input:focus-visible + .file-btn { outline: 3px solid var(--stamp); outline-offset: 2px; }
+.form .file-list { margin: 8px 0 0; font-size: 15px; color: var(--ink-soft); overflow-wrap: anywhere; }
+.form .about { margin: 0 0 4px; color: var(--ink-soft); }
+.form .after { font-size: 15px; color: var(--ink-soft); margin: 14px 0 0; }
+.form .btn { width: 100%; margin-top: 22px; }
+.form .file-btn { margin: 0; }
+.sent { background: var(--stamp-wash); border-radius: 10px; padding: 18px; margin-top: 18px; }
+
+/* документ крупно */
+.zoom { position: fixed; inset: 0; margin: 0; width: 100%; height: 100dvh; max-width: none; max-height: none; background: #10171c; color: #fff; }
+.zoom[open] { display: flex; flex-direction: column; }
+.zoom-bar { flex: none; display: flex; gap: 8px; padding: 8px; }
+.zoom-bar button { flex: 1; border: 0; border-radius: 8px; background: #25323b; color: #fff; font: 700 16px/1 var(--text); padding: 14px 6px; cursor: pointer; }
+.zoom-bar button:hover { background: #33434e; }
+.zoom-bar button:disabled { opacity: 0.4; cursor: default; }
+.zoom-view { flex: 1; overflow: auto; overscroll-behavior: contain; }
+.zoom-view img { display: block; width: 100%; height: auto; max-width: none; }
+
+@media (min-width: 900px) {
+  .page { padding-top: 44px; }
+  .branches { gap: 0 28px; }
+  .node { padding: 11px 14px 12px; }
+  .node .n { font-size: 20px; }
+  .node .d { font-size: 15px; }
+  .node .plus { font-size: 15.5px; }
+  .stem { height: 20px; }
+  .card { inset: 0 0 0 auto; width: 600px; height: 100dvh; max-height: 100dvh; border-radius: 0; }
+  .card[open] { animation-name: sheet-side; }
+  .card-scroll { padding: 0 32px 28px; }
+  .card-foot { padding: 14px 32px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card[open] { animation: none; }
+  .node { transition: none; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="head">
+    <h1>Родословная Дарьи Борисовой</h1>
+    <p class="lede">Зенгеры, Доманны и Фландены — предки по линии прабабушки Маргариты Николаевны Зенгер</p>
+  </header>
+
+  <p class="how">Нажмите на человека — откроются сведения о нём и документы.</p>
+  <ul class="legend">
+    <li><i></i>запись церковной книги</li>
+    <li class="lg-pub"><i></i>печатный источник</li>
+    <li class="lg-fam"><i></i>семейное древо и память семьи</li>
+  </ul>
+
+  <main>
+    <div class="tree"><div class="branches"><div class="branch"><h2 class="branch-name">Зенгеры</h2><a class="node node-pub" href="#peter"><span class="n">Петер Зенгер</span><span class="d">1761–1806 · фабрикант, лютеранин</span><span class="plus">+ Анна</span></a><span class="stem"></span><a class="node node-pub" href="#karl"><span class="n">Карл-Август Петрович Зенгер</span><span class="d">род. 1800 или 1802 – умер 1872</span><span class="d">аптекарь, потомственный дворянин с 1870</span><span class="plus">+ Екатерина Кубе</span></a><span class="stem"></span><a class="node node-doc" href="#leonid"><span class="n">Пётр-Леонид Карлович Зенгер</span><span class="d">1844 – между 1880 и 1884 · провизор, придворный аптекарь</span><span class="plus">+ Анастасия Лукинична Тарасова</span><span class="d">дочь дворцового гренадера · венчание 1871</span></a><span class="stem"></span><a class="node node-doc" href="#nikolay"><span class="n">Николай Леонидович Зенгер</span><span class="d">1875–1913 · инженер-технолог, директор ковровой фабрики, дворянин</span></a><span class="stem stem-grow"></span></div><div class="branch"><h2 class="branch-name">Фландены и Доманны</h2><a class="node node-doc" href="#cezar"><span class="n">Цезарь Петрович Фланден</span><span class="d">лекарь · умер до 1846</span><span class="plus">+ Шарлотта, сардинская подданная</span></a><span class="stem"></span><a class="node node-doc" href="#ippolit"><span class="n">Ипполит Цезаревич Фланден</span><span class="d">род. около 1823 · сардинский подданный, затем клинский купец</span><span class="plus">+ Стефанида Ивановна Бриан</span><span class="d">венчание 1846 · вероятно, мать Ольги</span></a><span class="stem"></span><a class="node node-doc" href="#olga"><span class="n">Ольга Ипполитовна Фланден</span><span class="plus">+ Эдуард Васильевич Доманн</span><span class="d">зубной врач, надворный советник</span></a><span class="stem"></span><a class="node node-doc" href="#neonila"><span class="n">Неонила (Леонилла) Эдуардовна Доманн</span><span class="d">родилась 13 сентября 1873</span></a><span class="stem stem-grow"></span></div></div><div class="join" aria-hidden="true"></div><p class="tree-note">венчание 29 мая 1898 года</p><span class="stem"></span><div class="trunk"><a class="node node-doc" href="#margarita"><span class="n">Маргарита Николаевна Зенгер</span><span class="d">родилась 1-го (скорее всего, августа) 1906, крещена 20 августа</span><span class="d">сестра Людмила (1899), братья Борис (1901) и Николай (1905)</span></a><p class="tree-note tree-note-gap">дальше — по семейному древу и памяти семьи, документами ещё не подтверждено</p><a class="node node-fam" href="#borisovy"><span class="n">муж — Александр Васильевич Борисов</span><span class="d">дети: Нина и Юрий</span></a><span class="stem stem-dashed"></span><a class="node node-fam" href="#borisovy"><span class="n">Юрий Борисов</span><span class="plus">+ Нелли</span></a><span class="stem stem-dashed"></span><a class="node node-fam" href="#borisovy"><span class="n">Максим Борисов</span></a><span class="stem stem-dashed"></span><a class="node node-fam" href="#borisovy"><span class="n">Анна · Дарья</span></a></div></div>
+
+    <section class="block ask">
+      <h2>Чего мы пока не знаем</h2>
+      <p>Линия от Маргариты Николаевны Зенгер к дедушке Юре известна только из семейного древа — документа у нас нет. Помочь может любая мелочь.</p>
+      <ul>
+        <li>Годы и места рождения дедушки Юры, бабушки Нины и их отца, Александра Васильевича Борисова.</li>
+        <li>Любой документ, где мать Юрия или Нины названа по имени: свидетельство о рождении или о браке, старая анкета, справка.</li>
+        <li>Бумаги бабушки Нины: черновики древа, выписки, письма.</li>
+        <li>Листы семейного древа — фотография каждого листа целиком.</li>
+        <li>Старые фотографии, особенно подписанные на обороте.</li>
+      </ul>
+      <a class="btn" href="#borisovy/add">Рассказать или прислать фото</a>
+    </section>
+
+    <section class="block">
+      <h2>Коротко</h2>
+      <p>Отправная точка — рукописное родословное древо семьи. По рассказу семьи, бабушка Нина, сестра дедушки Юры, много лет занималась родословной; древо, по всей видимости, её работа. Сведения из древа проверены по подлинным записям церковных книг и по дворянской родословной книге. В документ вошло подтверждённое; то, что известно только из древа и рассказов семьи, отмечено отдельно.</p><ul><li><strong>Линия от начала XIX века до прабабушки Маргариты Зенгер (1906) подтверждена</strong> подлинными записями церковных книг о рождении и венчании для большинства поколений, а для старших Зенгеров — «Родословной книгой дворянства Московской губернии». На трёх записях есть собственноручные подписи предков, ещё одна — вероятно, подпись Николая Леонидовича (1907).</li><li><strong>Прямые предки — две семьи.</strong> Зенгеры — московские аптекари «из иностранцев», потомственные дворяне с 1870 года. Фландены — подданные Сардинского королевства, ставшие клинскими купцами; с ними породнился московский зубной врач Эдуард Доманн.</li><li><strong>Звено от Маргариты Зенгер к дедушке Юре пока известно только из семейного древа и памяти семьи</strong> — документа нет. Как его получить — в разделе «Что делать дальше».</li><li><strong>Брат прапрадеда, Борис Зенгер, в 1908 году женился на графине Анне Александровне Барановой, урождённой Олениной</strong> — родство с Олениными через брак, а не кровное.</li></ul>
+    </section>
+
+    <section class="block">
+      <h2>Ещё в родословной</h2>
+      <ul class="more"><li><a href="#boris"><span class="more-name">Борис Леонидович Зенгер и графиня Анна Александровна Баранова, урождённая Оленина</span><span class="more-what">брат прапрадеда · венчание 9 января 1908 года</span></a></li><li><a href="#margarita"><span class="more-name">Николай Николаевич Зенгер</span><span class="more-what">брат Маргариты, родился в 1905 году</span></a></li><li><a href="#karl"><span class="more-name">Аптека на Большой Полянке</span><span class="more-what">с 1839 года — «Придворная»</span></a></li><li><a href="#ippolit"><span class="more-name">Ковровая фабрика в Козлове</span><span class="more-what">Фландены, затем директор — Николай Леонидович Зенгер</span></a></li><li><a href="#moskva"><span class="more-name">Москва 1910–1917</span><span class="more-what">адреса семьи по книгам «Вся Москва»</span></a></li></ul>
+    </section>
+
+    <section class="block">
+      <details>
+        <summary>Старые слова</summary>
+        <p>Даты в старых документах — по старому стилю. Чтобы получить новый стиль, в XIX веке прибавляют 12 дней, с марта 1900 года — 13.</p>
+        <ul><li><strong>Метрическая книга</strong> — церковная книга записей о рождениях (крещениях), венчаниях и смертях.</li><li><strong>Поручители</strong> — свидетели при венчании, ручавшиеся, что препятствий к браку нет. <strong>Оглашение</strong> — объявление в церкви о предстоящей свадьбе.</li><li><strong>Исповедная ведомость</strong> — список прихожан по домам, который священник составлял каждый год.</li><li><strong>Провизор</strong> — аптечная учёная степень, которую присуждали после экзамена при университете; <strong>лекарь</strong> — врач.</li><li><strong>Чины</strong> (от младшего к старшему): титулярный советник, коллежский асессор, надворный советник, коллежский советник, статский советник, действительный статский советник. «<strong>И кавалер</strong>» — награждён орденом.</li><li><strong>Купец 2-й гильдии</strong> — купцы делились на гильдии по размеру капитала; с 1863 года гильдий было две, вторая — младшая.</li><li><strong>Дворцовый гренадер</strong> — солдат почётной дворцовой охраны.</li><li><strong>Дворянское депутатское собрание</strong> — губернское учреждение, которое вело дворянскую родословную книгу.</li><li><strong>Сардинское королевство</strong> — итальянское государство, с 1861 года — Королевство Италия; поэтому в 1846 году Фландены «сардинские», а в 1870-м — «итальянские» подданные.</li><li><strong>Иноверческое кладбище на Введенских горах</strong> — московское кладбище, основанное для неправославных (лютеран, католиков); ныне Введенское.</li><li><strong>ф. / оп. / д. / с.</strong> — фонд, опись, дело, номер скана: адрес документа в архиве.</li></ul>
+      </details>
+      <details>
+        <summary>Документы и где их смотреть</summary>
+        <div class="src-table"><div class="src-row"><span class="src-year">1846</span><span class="src-what">Венчание Ипполита Фландена и Стефаниды Бриан</span><span class="src-ref">ф. 203 / оп. 745 / д. 413 / с. 635</span></div><div class="src-row"><span class="src-year">1847</span><span class="src-what">Запись, где Ипполит Фланден назван «сардинский подданный»</span><span class="src-ref">ф. 203 / оп. 745 / д. 425 / с. 8</span></div><div class="src-row"><span class="src-year">1870</span><span class="src-what">Крещение сына Ипполита Фландена; крёстная Ольга Фланден; подпись Ипполита</span><span class="src-ref">ф. 203 / оп. 776 / д. 953 / с. 114</span></div><div class="src-row"><span class="src-year">1871</span><span class="src-what">Венчание Леонида Зенгера и Анастасии Тарасовой</span><span class="src-ref">ф. 1639 / оп. 1 / д. 23 / с. 57</span></div><div class="src-row"><span class="src-year">1871</span><span class="src-what">Рождение Ипполита Доманна; подпись Эдуарда Доманна</span><span class="src-ref">ф. 2126 / оп. 1 / д. 750А / с. 405</span></div><div class="src-row"><span class="src-year">1873</span><span class="src-what">Рождение Неонилы Доманн</span><span class="src-ref">ф. 2126 / оп. 1 / д. 750А / с. 502</span></div><div class="src-row"><span class="src-year">1874</span><span class="src-what">Рождение Ольги Зенгер; подпись Леонида Зенгера</span><span class="src-ref">ф. 203 / оп. 776 / д. 518 / с. 181</span></div><div class="src-row"><span class="src-year">1875</span><span class="src-what">Рождение Николая Леонидовича Зенгера</span><span class="src-ref">ф. 203 / оп. 776 / д. 518 / с. 229</span></div><div class="src-row"><span class="src-year">1877</span><span class="src-what">Рождение Бориса Леонидовича Зенгера</span><span class="src-ref">ф. 203 / оп. 776 / д. 518 / с. 329</span></div><div class="src-row"><span class="src-year">1880</span><span class="src-what">Л. К. Зенгер и академик В. Е. Маковский — поручители на венчании</span><span class="src-ref">ф. 203 / оп. 776 / д. 519 / с. 28</span></div><div class="src-row"><span class="src-year">1884</span><span class="src-what">Опись дворянской опеки: опека над детьми Леонида Карловича Зенгера (дело № 4632)</span><span class="src-ref">ф. 49 / оп. 3, скан описи 143</span></div><div class="src-row"><span class="src-year">около 1894</span><span class="src-what">«Дом наследников провизора Зенгер», исповедная ведомость</span><span class="src-ref">ф. 2121 / оп. 1 / д. 532 / с. 12</span></div><div class="src-row"><span class="src-year">1898</span><span class="src-what">Оглашение брака Марии Доманн (11 и 18 января); мать — «ур. Фланден» (лютеранская книга)</span><span class="src-ref">ф. 1476 / оп. 2 / д. 21 / с. 18</span></div><div class="src-row"><span class="src-year">1898</span><span class="src-what">Венчание Стефаниды и Марии Доманн (21-го, после оглашения в январе)</span><span class="src-ref">ф. 2124 / оп. 2 / д. 213 / с. 275</span></div><div class="src-row"><span class="src-year">1898</span><span class="src-what">Венчание Ольги Зенгер и В. М. Штейермана (4 мая)</span><span class="src-ref">ф. 2121 / оп. 2 / д. 199 / с. 51</span></div><div class="src-row"><span class="src-year">1898</span><span class="src-what">Венчание Николая Зенгера и Неонилы Доманн (29 мая)</span><span class="src-ref">ф. 2121 / оп. 2 / д. 199 / с. 52</span></div><div class="src-row"><span class="src-year">1899</span><span class="src-what">Рождение Людмилы Зенгер</span><span class="src-ref">ф. 203 / оп. 776 / д. 522 / с. 13</span></div><div class="src-row"><span class="src-year">1901</span><span class="src-what">Рождение Бориса Николаевича Зенгера</span><span class="src-ref">ф. 2124 / оп. 2 / д. 198 / с. 36</span></div><div class="src-row"><span class="src-year">1905</span><span class="src-what">Рождение Николая Николаевича Зенгера</span><span class="src-ref">ф. 203 / оп. 780 / д. 3360 / с. 437</span></div><div class="src-row"><span class="src-year">1906</span><span class="src-what">Рождение Маргариты Зенгер, запись № 34</span><span class="src-ref">ф. 203 / оп. 780 / д. 3661 / с. 18</span></div><div class="src-row"><span class="src-year">1906</span><span class="src-what">Следующий лист: итог «родившихся в Августе месяце»</span><span class="src-ref">ф. 203 / оп. 780 / д. 3661, следующий скан</span></div><div class="src-row"><span class="src-year">1906</span><span class="src-what">Венчание Зинаиды Доманн и М. Н. Шингарева (12 мая)</span><span class="src-ref">ф. 203 / оп. 780 / д. 3514 / с. 104</span></div><div class="src-row"><span class="src-year">1907</span><span class="src-what">Крещение у Шингаревых; крёстные — Н. Л. Зенгер (вероятно, его подпись) и вдова Ольга Ипполитовна Доманн</span><span class="src-ref">ф. 203 / оп. 780 / д. 3673 / с. 14</span></div><div class="src-row"><span class="src-year">1908</span><span class="src-what">Венчание Бориса Леонидовича Зенгера и графини А. А. Барановой</span><span class="src-ref">ф. 2121 / оп. 2 / д. 199 / с. 108</span></div><div class="src-row"><span class="src-year">1913</span><span class="src-what">Смерть Николая Леонидовича Зенгера</span><span class="src-ref">ф. 203 / оп. 782 / д. 84 / с. 46</span></div><div class="src-row"><span class="src-year">1914</span><span class="src-what">Маргарита Зенгер — крёстная, апрель (по описи — книга церкви села Козлово)</span><span class="src-ref">ф. 203 / оп. 780 / д. 4764 / с. 14</span></div><div class="src-row"><span class="src-year">1914</span><span class="src-what">Леонилла Зенгер — «вдова», крёстная, ноябрь</span><span class="src-ref">ф. 2126 / оп. 2 / д. 6 / с. 55</span></div><div class="src-row"><span class="src-year">1916</span><span class="src-what">Ольга Ипполитовна Доманн — «вдова надворного советника», жива</span><span class="src-ref">ф. 2122 / оп. 2 / д. 119 / с. 470</span></div></div><p><strong>Печатные источники и базы:</strong> Л. М. Савёлов (ред.), «Родословная книга дворянства Московской губернии», т. 1, 1914, с. 611–612; «Московский некрополь», т. 1, СПб., 1907, с. 471; В. Самохвалов, «Плеяда медиков», «Медицинская газета», № 29, 18.04.2008; Энциклопедический словарь Брокгауза и Ефрона, т. XIIa, 1894, с. 545, статья «Зенгер, Николай Карлович»; К. И. Счётчиков, «Корчевская старина», вып. 6, М., 2008, с. 35–36; «Православные храмы Тверской земли» (sobory.ru, церковь в Козлове); база Эрика Амбургера «Иностранцы в Российской империи» (Erik-Amburger-Datenbank), запись 40682 (внутренний номер 41373) (Н. Л. Зенгер: учёба в Риге в 1896–1903 годах, с 1906 года директор ковровой фабрики в Завидове); «Подвиг народа» (Н. Н. Зенгер); «Открытый список»; «Вся Москва», 1910–1930; «Медицинские списки» Российской империи 1822–1828 (archive.org).</p>
+      </details>
+    </section>
+  </main>
+
+  <p class="foot">В родословную вошло только то, что подтверждено записью церковной книги или названной публикацией; сведения из семейного древа и рассказов семьи отмечены отдельно. Декабрь 2026 года.</p>
+</div>
+
+<dialog class="card" id="card" aria-labelledby="card-title">
+  <div class="card-bar"><button type="button" class="close" data-close>Закрыть</button></div>
+  <div class="card-scroll" id="card-scroll">
+    <div id="view-card">
+      <h2 id="card-title"></h2>
+      <p class="years" id="card-years"></p>
+      <span class="mark" id="card-mark"></span>
+      <div class="card-body" id="card-body"></div>
+    </div>
+    <form class="form" id="view-add" hidden novalidate>
+      <h2>Знаю больше или вижу ошибку</h2>
+      <p class="about">О ком: <strong id="add-about"></strong></p>
+      <label for="f-who">Кто вы<span class="hint">Имя и кем приходитесь семье</span></label>
+      <input type="text" id="f-who" name="who" autocomplete="name">
+      <label for="f-text">Что добавить или поправить<span class="hint">Имена, годы, места, истории — как помните</span></label>
+      <textarea id="f-text" name="text"></textarea>
+      <label for="f-photo">Фото документа или снимка<span class="hint">С телефона можно сразу сфотографировать</span></label>
+      <input type="file" class="file-input" id="f-photo" name="photo" accept="image/*" multiple>
+      <label for="f-photo" class="btn btn-quiet file-btn">Сфотографировать или выбрать фото</label>
+      <p class="file-list" id="file-list" hidden></p>
+      <label for="f-contact">Как с вами связаться<span class="hint">Телефон или мессенджер — по желанию</span></label>
+      <input type="text" id="f-contact" name="contact">
+      <button type="submit" class="btn">Отправить</button>
+      <p class="after">Сообщение получит семья Борисовых. В родословной оно появится после проверки.</p>
+      <div class="sent" id="add-sent" hidden>Это макет: сообщение пока никуда не отправлено. Приём сообщений и фотографий подключим следующим шагом.</div>
+    </form>
+  </div>
+  <div class="card-foot" id="card-foot"><a class="btn btn-quiet" id="add-link" href="#">Знаю больше или вижу ошибку</a></div>
+</dialog>
+
+<dialog class="zoom" id="zoom" aria-label="Документ крупно">
+  <div class="zoom-bar">
+    <button type="button" id="zoom-out">Мельче</button>
+    <button type="button" id="zoom-in">Крупнее</button>
+    <button type="button" data-close>Закрыть</button>
+  </div>
+  <div class="zoom-view" id="zoom-view"><img id="zoom-img" alt=""></div>
+</dialog>
+
+<script type="application/json" id="cards">{"peter": {"title": "Петер Зенгер", "years": "1761–1806", "status": "pub", "statusLabel": "По печатному источнику", "body": "<p>Иностранец, фабрикант, лютеранин; жена — Анна. Известен по статье В. Самохвалова «Плеяда медиков» («Медицинская газета», № 29, 18 апреля 2008 года). С этим согласуется отчество Карла в дворянской книге — «Карл-Август Петр.».<\/p>"}, "karl": {"title": "Карл-Август Петрович Зенгер", "years": "19 февраля 1800 или 1802 — 17 марта 1872", "status": "pub", "statusLabel": "По печатному источнику", "body": "<p>По дворянской книге — «из иностранцев», на государственной службе с 1834 года, титулярный советник с 1837-го. В 1870 году награждён орденом Святого Владимира 4-й степени, который давал потомственное дворянство; в 1872 году род Зенгеров внесён в III часть «Родословной книги дворянства Московской губернии» (дворянство, полученное за службу и награды). Жена — <strong>Екатерина Кубе<\/strong>.<\/p><p>По справочнику «Московский некрополь», Карл-Август Зенгер родился 19 февраля 1800 года, умер 17 марта 1872 года и похоронен на Иноверческом кладбище на Введенских горах. Дворянская книга, ссылаясь на тот же «Некрополь», пишет год рождения 1802 — одна из книг ошибается.<\/p><section class=\"sub\"><h3>Аптека на Большой Полянке<\/h3><p class=\"sub-years\">по статье «Плеяда медиков» <span class=\"mark mark-pub\">По печатному источнику<\/span><\/p><p>Карл Петрович родился в Санкт-Петербургской губернии. Аптеку на Большой Полянке в 1802 году купил Илья Христофорович Кубе (1779–1824). В 1824 году Карл Петрович «принял в управление аптеку покойного патрона… и женился на его дочери» (по дворянской книге жена — Екатерина Кубе); в 1827 году сдал экзамен на аптекаря; в 1833 году вместе с аптекарем Феррейном и провизором Юргенсоном выступил с предложением открыть первую в Москве гомеопатическую аптеку. В 1839 году аптеке на Большой Полянке присвоено название «Придворная». Супруги вырастили восьмерых детей.<\/p><p>С этим согласуются официальные «Медицинские списки» Российской империи: в 1824 году среди управляющих вольными аптеками Москвы записан «провизор Илья Кубе», в 1825 году на том же месте списка — «провизор Зенгер» (без имени), в 1826–1827 годах — «провизор Карл Зенгер», в 1828 году — «аптекарь Карл Зенгер». Сама аптека в списках не названа.<\/p><p>Дети Карла Петровича по дворянской книге: Анастасия-Амалия (1826); <strong>Карл-Илья<\/strong> (1829–1885) — действительный статский советник, помощник главного доктора Голицынской больницы, жена — Александра Ивановна; «Александра» (1830 — в книге имя женское, но запись стоит под номером, как у сыновей; в статье «Плеяда медиков» среди сыновей назван Александр); Елизавета-Матильда (1837); Август-Владимир (1840); <strong>Николай-Вениамин<\/strong> (1841; в книге — «? † 1877», со ссылкой на «Некрополь»); Анна-Мария (1843) и <strong>Пётр-Леонид<\/strong> (1844) — прапрапрадедушка Дарьи. Энциклопедический словарь Брокгауза и Ефрона (т. XIIa, 1894, с. 545) пишет о зоологе Николае Карловиче Зенгере, который с 1863 года до смерти в 1877 году был хранителем Зоологического музея Московского университета, — вероятно, это он.<\/p><figure><button type=\"button\" class=\"scan\" data-full=\"img/01.jpg\" aria-label=\"Увеличить документ\"><img src=\"img/01_s.jpg\" width=\"760\" height=\"357\" loading=\"lazy\" alt=\"\"><\/button><figcaption>«Родословная книга дворянства Московской губернии» (под ред. Л. М. Савёлова, 1914), с. 611: «Зенгер 1872. III … Карл-Август Петр., из иностран., р. 1802, в службе 1834, титул. сов. 1837, орд. Св. Влад. 4 — 1870 … Ж. Екатерина Кубе».<\/figcaption><\/figure><figure><button type=\"button\" class=\"scan\" data-full=\"img/02.jpg\" aria-label=\"Увеличить документ\"><img src=\"img/02_s.jpg\" width=\"760\" height=\"1198\" loading=\"lazy\" alt=\"\"><\/button><figcaption>Та же книга, с. 612: дети Карла-Августа (II), внуки (III) — среди них «Николай Петр. (Леонидович), р. 3 авг. 1875, инж.-тех. Ж. дочь надв. сов. Неонила Эдуард. Доманн» (Петрович — по первому имени отца, Пётр-Леонид), — и правнуки (IV), среди них Людмила (1899) и Борис (1901).<\/figcaption><\/figure><\/section>"}, "leonid": {"title": "Пётр-Леонид (Леонид) Карлович Зенгер", "years": "2 июня 1844 (по дворянской книге) — умер между 1880 и 1884 годами", "status": "doc", "statusLabel": "Подтверждено церковной книгой", "body": "<p>В записях — «провизор Московского университета» (1871), «провизор и придворный аптекарь» (1874), «титулярный советник и кавалер, провизор» (1875); в дворянской книге и в записи 1899 года («вдова коллежского асессора») — коллежский асессор. Лютеранин. <strong>19 мая 1871 года<\/strong> обвенчался с <strong>Анастасией Лукиничной Тарасовой<\/strong> — 21 года, православной, «дочерью умершего дворцового гренадера». Жениху в записи 27 лет, хотя по дате рождения из дворянской книги выходит 26. Детей крестили в церкви Космы и Дамиана в Кадашах, в Замоскворечье.<\/p><p>Дети: <strong>Ольга<\/strong> (1 апреля 1874), <strong>Николай<\/strong> (3 августа 1875) — прапрадедушка Дарьи, <strong>Борис<\/strong> (24 июля 1877).<\/p><p>24 августа 1880 года Леонид Карлович был одним из трёх поручителей невесты на венчании в Преображенской церкви при богадельне; другим поручителем записан «Академик Владимир Егорович Маковский» — так звали известного художника, академика живописи.<\/p><p>В исповедной ведомости записан «Дом наследников провизора Зенгер»: Анастасия Лукинична — «вдова провизора», 44 лет, с детьми Ольгой (19), Николаем (18) и Борисом (16). Года на листе нет; по возрасту детей это конец 1893 — начало 1894 года.<\/p><p>Точнее время смерти показывает опись дворянской опеки: «Дело об установлении опеки над малолетними детьми Зенгера Леонида Карловича», 22 февраля 1884 — 25 июля 1894 года. Значит, Леонид Карлович умер между августом 1880 и февралём 1884 года. Дело закрыто 25 июля 1894 года — на следующий день после того, как младшему, Борису, исполнилось 17 лет.<\/p><figure><button type=\"button\" class=\"scan\" data-full=\"img/03.jpg\" aria-label=\"Увеличить документ\"><img src=\"img/03_s.jpg\" width=\"760\" height=\"575\" loading=\"lazy\" alt=\"\"><\/button><figcaption>Венчание Леонида Карловича Зенгера и Анастасии Лукиничны Тарасовой, 19 мая 1871 года, запись № 29.<\/figcaption><\/figure><figure><button type=\"button\" class=\"scan\" data-full=\"img/04.jpg\" aria-label=\"Увеличить документ\"><img src=\"img/04_s.jpg\" width=\"760\" height=\"614\" loading=\"lazy\" alt=\"\"><\/button><figcaption>Рождение Ольги Зенгер, 1 апреля 1874 года. Отец — «провизор и придворный аптекарь Леонид Карлович Зенгер», справа — его подпись. Крёстные — коллежский советник Никифор Иванович [фамилия неразборчива] и «жена статского советника Александра Ивановна Зенгер» (по дворянской книге так звали жену Карла-Ильи, дяди девочки).<\/figcaption><\/figure><figure><button type=\"button\" class=\"scan\" data-full=\"img/05.jpg\" aria-label=\"Увеличить документ\"><img src=\"img/05_s.jpg\" width=\"760\" height=\"616\" loading=\"lazy\" alt=\"\"><\/button><figcaption>Рождение Николая Леонидовича Зенгера, 3 августа 1875 года (запись № 14, крещён 8 августа), церковь Космы и Дамиана в Кадашах.<\/figcaption><\/figure><figure><button type=\"button\" class=\"scan\" data-full=\"img/06.jpg\" aria-label=\"Увеличить документ\"><img src=\"img/06_s.jpg\" width=\"760\" height=\"617\" loading=\"lazy\" alt=\"\"><\/button><figcaption>24 августа 1880 года, запись № 2: среди поручителей невесты — «Титулярный советник Леонид Карлович Зенгер» и «Академик Владимир Егорович Маковский».<\/figcaption><\/figure><figure><button type=\"button\" class=\"scan\" data-full=\"img/07.jpg\" aria-label=\"Увеличить документ\"><img src=\"img/07_s.jpg\" width=\"760\" height=\"612\" loading=\"lazy\" alt=\"\"><\/button><figcaption>Исповедная ведомость, около 1894 года: «Дом наследников провизора Зенгер» — «вдова провизора Анастасия Лукина Зенгер», 44 лет, с детьми Ольгой, Николаем и Борисом.<\/figcaption><\/figure><figure><button type=\"button\" class=\"scan\" data-full=\"img/08.jpg\" aria-label=\"Увеличить документ\"><img src=\"img/08_s.jpg\" width=\"760\" height=\"589\" loading=\"lazy\" alt=\"\"><\/button><figcaption>Опись архива дворянской опеки, дело № 4632: «Дело об установлении опеки над малолетними детьми Зенгера Леонида Карловича», 22 февраля 1884 — 25 июля 1894.<\/figcaption><\/figure>"}, "nikolay": {"title": "Николай Леонидович Зенгер", "years": "3 августа 1875 — 14 мая 1913", "status": "doc", "statusLabel": "Подтверждено церковной книгой", "body": "<p><strong>29 мая 1898 года<\/strong> студент Рижского политехнического института Николай Леонидович Зенгер, 22 лет, обвенчался с Неонилой Эдуардовной Доманн, 24 лет. Поручители жениха — студент Рижского политехнического института Андрей [фамилия неразборчива] и брат Борис Леонидович; поручители невесты — её отец Эдуард Доманн, брат Ипполит и личный почётный гражданин Петербурга [имя читается неуверенно]. Оба венчающихся — православные. Почти за месяц до того, 4 мая, в той же книге записано венчание сестры Николая Ольги с отставным прапорщиком Виктором Михайловичем Штейерманом.<\/p><p>Николай Леонидович стал инженером-технологом. В записи 1906 года он — «Клинского уезда директор фабрики товарищества русской мануфактуры ковровых изделий». Николая (1905) и Маргариту (1906) крестил один и тот же священник, Иоанн Голиков; в 1914 году он же крестил девочку, у которой Маргарита была крёстной, а эта книга 1914 года, по описи архива, — книга церкви села Козлово.<\/p><p>Дети: <strong>Людмила<\/strong> (6 марта 1899; крёстные — дед Эдуард Доманн и бабушка Анастасия Зенгер), <strong>Борис<\/strong> (5 мая 1901, крещён 27 мая — по описи архива, в Пименовской церкви; крёстные — дядя Борис Леонидович и бабушка Ольга Ипполитовна Доманн), <strong>Николай<\/strong> (1905) и <strong>Маргарита<\/strong> (1906).<\/p><p>В 1907 году Николай Леонидович — крёстный у сына Зинаиды Эдуардовны Шингаревой; в графе для подписей стоит «Потомственный дворянин города Москвы Николай Леонидович Зенгер» — вероятно, его собственная подпись (видна только уменьшенная копия).<\/p><p>Николай Леонидович умер <strong>14 мая 1913 года<\/strong>, 37 лет, «от крупозного воспаления лёгких»; похоронен 16 мая на Иноверческом кладбище на Введенских горах. Венчал его в 1898 году и отпевал в 1913-м один и тот же священник — Руф Соловьёв.<\/p><figure><button type=\"button\" class=\"scan\" data-full=\"img/09.jpg\" aria-label=\"Увеличить документ\"><img src=\"img/09_s.jpg\" width=\"760\" height=\"615\" loading=\"lazy\" alt=\"\"><\/button><figcaption>Венчание Николая Леонидовича Зенгера и Неонилы Эдуардовны Доманн, 29 мая 1898 года (запись № 8).<\/figcaption><\/figure><figure><button type=\"button\" class=\"scan\" data-full=\"img/10.jpg\" aria-label=\"Увеличить документ\"><img src=\"img/10_s.jpg\" width=\"760\" height=\"605\" loading=\"lazy\" alt=\"\"><\/button><figcaption>Рождение Людмилы Зенгер, 6 марта 1899 года (запись № 14): «Потомственный дворянин Николай Леонидов Зенгер и законная его жена Леонилла Эдуардова».<\/figcaption><\/figure><figure><button type=\"button\" class=\"scan\" data-full=\"img/11.jpg\" aria-label=\"Увеличить документ\"><img src=\"img/11_s.jpg\" width=\"760\" height=\"602\" loading=\"lazy\" alt=\"\"><\/button><figcaption>Смерть Николая Леонидовича Зенгера, 14 мая 1913 года: «Потомственный дворянин Московской губернии, инженер-технолог… 37… от крупозного воспаления лёгких».<\/figcaption><\/figure><figure><button type=\"button\" class=\"scan\" data-full=\"img/12.jpg\" aria-label=\"Увеличить документ\"><img src=\"img/12_s.jpg\" width=\"760\" height=\"601\" loading=\"lazy\" alt=\"\"><\/button><figcaption>Рождение Бориса Николаевича Зенгера, 5 мая 1901 года (запись № 83). Родители — «дворянин Николай Леонидов Зенгер и законная жена его Леонилла Эдуардовна»; крёстные — «дворянин Борис Леонидов Зенгер; вдова надворного советника Ольга Ипполитова Доманн».<\/figcaption><\/figure>"}, "cezar": {"title": "Цезарь Петрович Фланден", "years": "умер до 1846 года", "status": "doc", "statusLabel": "Подтверждено церковной книгой", "body": "<p>В записи о венчании сына (1846) он назван умершим лекарем: «умершаго лекаря Цесаря Петрова Фландена». Его вдова <strong>Шарлотта<\/strong> записана там «Сардинская подданная вдова Шарлота Фланден». Вероятно, это он значится в официальном «Медицинском списке» 1822 года в разделе «Дентисты» — «Фланденъ Кесарь»: совпадает редкое имя.<\/p>"}, "ippolit": {"title": "Ипполит Цезаревич Фланден и Стефанида Ивановна Бриан", "years": "Ипполит — родился около 1823", "status": "doc", "statusLabel": "Подтверждено церковной книгой", "body": "<p><strong>29 сентября 1846 года<\/strong> сын «умершаго лекаря Цесаря Петрова Фландена» Ипполит, 23 лет, лютеранин, обвенчался со <strong>Стефанидой Ивановной Бриан<\/strong>, 17 лет, православной, дочерью умершего учителя, французского подданного Ивана Викторова Бриана. Поручители жениха — его мать, вдова Шарлотта Фланден, и подданный французской Швейцарии Иван Францевич [фамилия неразборчива].<\/p><p>В 1847 году Ипполит — «сардинский подданный», а к 1870 году — «клинский 2-й гильдии купец». Прямо его сыном в записи назван Ипполит (родился 22 декабря 1869 года). По отчеству и семейным записям его дети также Георгий («итальянский подданный»), <strong>Ольга<\/strong> — прапрапрабабушка Дарьи (в лютеранской записи 1898 года она «ур. Фланден») — и Леонила. Мать Ольги в документах не названа; вероятно, это Стефанида Ивановна: в 1870 году она записана женой Ипполита «первым браком».<\/p><section class=\"sub\"><h3>Ковровая фабрика в Козлове<\/h3><p class=\"sub-years\">по краеведческим публикациям <span class=\"mark mark-pub\">По печатному источнику<\/span><\/p><p>По книге краеведа К. И. Счётчикова «Корчевская старина» (вып. 6, М., 2008, с. 35–36), фабрика в Козлове была миткалевой и принадлежала клинскому купцу Роберту Гилю; 23 мая 1865 года она сгорела и «была восстановлена купцом Ипполитом Цезаревичем Фланден, и на ней было налажено ковровое производство». С 1887 года действовало «Товарищество русской мануфактуры ковровых изделий (Фланден и К°)». По сведениям сайта «Православные храмы Тверской земли» (sobory.ru), церковь в Козлове в 1880 году перестроена из часовни «тщанием господ Фланден и Мак-Гель», крестьян и рабочих фабрики. По церковной записи, в 1906 году директором фабрики «товарищества русской мануфактуры ковровых изделий» записан Николай Леонидович Зенгер — муж внучки Ипполита.<\/p><figure><button type=\"button\" class=\"scan\" data-full=\"img/13.jpg\" aria-label=\"Увеличить документ\"><img src=\"img/13_s.jpg\" width=\"760\" height=\"635\" loading=\"lazy\" alt=\"\"><\/button><figcaption>Венчание Ипполита Фландена и Стефаниды Бриан, 29 сентября 1846 года (запись № 7).<\/figcaption><\/figure><figure><button type=\"button\" class=\"scan\" data-full=\"img/14.jpg\" aria-label=\"Увеличить документ\"><img src=\"img/14_s.jpg\" width=\"760\" height=\"583\" loading=\"lazy\" alt=\"\"><\/button><figcaption>Крещение Ипполита, сына Ипполита Фландена (родился 22 декабря 1869 года). Крёстные — брат Георгий, «итальянский подданный», и «купеческая дочь Ольга Ипполитова Фланден». Справа — подпись отца, Ипполита Фландена.<\/figcaption><\/figure><\/section>"}, "olga": {"title": "Эдуард Васильевич Доманн и Ольга Ипполитовна Фланден", "years": "брак — между январём 1870 и сентябрём 1871 (запись о венчании не найдена)", "status": "doc", "statusLabel": "Подтверждено церковной книгой", "body": "<p><strong>Эдуард Васильевич Доманн<\/strong> (в записи 1871 года — «Александр Эдуард») — московский зубной врач, лютеранин; в записи о венчании дочери 29 мая 1898 года — «Надворный Советник». В начале 1870 года Ольга Ипполитовна — ещё «купеческая дочь» Фланден, а в сентябре 1871 года — «законная жена» Доманна.<\/p><p>Их дети по документам: Ипполит (5 сентября 1871), <strong>Неонила<\/strong> (13 сентября 1873) — прапрабабушка Дарьи, Мария, Стефанида, Зинаида и Александр. <strong>21 января 1898 года<\/strong> в один день венчались две сестры: Стефанида, 18 лет, — с Константином Ивановичем Крутицким, и Мария, 22 лет, — с ветеринарным врачом Московского губернского земства Георгием Ивановичем Земелем. Обе названы дочерьми «почётного члена Московского Совета детских приютов, зубного врача надворного советника Александра-Эдуарда Васильевича Доманн»; поручители невест — отец, мать Ольга Ипполитовна, почётный гражданин Николай Гаврилович Зимин и потомственный дворянин Владимир Карлович Зенгер, а у жениха Марии — в том числе Борис Леонидович Зенгер. Месяц на листе не указан, но в лютеранской книге оглашение брака Марии — 11 и 18 января, так что венчание было 21 января. <strong>12 мая 1906 года<\/strong> «дочь надворного советника, домашняя учительница Зинаида Эдуардовна Доманн», 24 лет, обвенчалась с лекарем Михаилом Николаевичем Шингаревым; её поручители — мужья сестёр, Земель и Крутицкий. В 1914 году записан «сын надворного советника Александр Эдуардов Доманн» — по отчеству и званию отца, брат Неонилы.<\/p><p>20 апреля 1899 года Эдуард Васильевич ещё жив (крёстный внучки Людмилы), а 27 мая 1901 года Ольга Ипполитовна уже «вдова надворного советника»: он умер между этими датами. Ольга Ипполитовна жива ещё 26 апреля 1916 года.<\/p><figure><button type=\"button\" class=\"scan\" data-full=\"img/15.jpg\" aria-label=\"Увеличить документ\"><img src=\"img/15_s.jpg\" width=\"760\" height=\"612\" loading=\"lazy\" alt=\"\"><\/button><figcaption>Рождение Ипполита Доманна, 5 сентября 1871 года (запись № 20): «Зубной врач Александр Эдуард Васильев Доманн… и законная его жена Ольга Ипполитова». Справа — подпись Эдуарда Доманна.<\/figcaption><\/figure><figure><button type=\"button\" class=\"scan\" data-full=\"img/16.jpg\" aria-label=\"Увеличить документ\"><img src=\"img/16_s.jpg\" width=\"760\" height=\"607\" loading=\"lazy\" alt=\"\"><\/button><figcaption>Лютеранская книга, оглашения 1898 года: Мария Доманн — «дочь зубного врача, придворного [так в записи] советника Эдуарда (Edward) Доман (Dohmann) и жены его Ольги (Olga) ур. Фланден (Flandin)».<\/figcaption><\/figure><figure><button type=\"button\" class=\"scan\" data-full=\"img/17.jpg\" aria-label=\"Увеличить документ\"><img src=\"img/17_s.jpg\" width=\"760\" height=\"603\" loading=\"lazy\" alt=\"\"><\/button><figcaption>21 января 1898 года, записи № 4 и 5: венчание сестёр Стефаниды и Марии Доманн, «дочерей зубного врача надворного советника Александра-Эдуарда Васильевича Доманн».<\/figcaption><\/figure><figure><button type=\"button\" class=\"scan\" data-full=\"img/18.jpg\" aria-label=\"Увеличить документ\"><img src=\"img/18_s.jpg\" width=\"760\" height=\"607\" loading=\"lazy\" alt=\"\"><\/button><figcaption>12 мая 1906 года, запись № 11: венчание лекаря Михаила Николаевича Шингарева и «дочери надворного советника, домашней учительницы Зинаиды Эдуардовны Доманн».<\/figcaption><\/figure>"}, "neonila": {"title": "Неонила (Леонилла) Эдуардовна Доманн", "years": "родилась 13 сентября 1873 года", "status": "doc", "statusLabel": "Подтверждено церковной книгой", "body": "<p>Родилась <strong>13 сентября 1873 года<\/strong> (25 сентября по новому стилю), крещена 21 октября. Крёстные — дядя Георгий Ипполитович Фланден и тётя, «девица Леонила Ипполитова Фланден». Крещена Неонилой; в записях о рождении её детей (1899, 1901, 1905, 1906) она — Леонилла, в дворянской книге 1914 года — Неонила.<\/p><figure><button type=\"button\" class=\"scan\" data-full=\"img/19.jpg\" aria-label=\"Увеличить документ\"><img src=\"img/19_s.jpg\" width=\"760\" height=\"604\" loading=\"lazy\" alt=\"\"><\/button><figcaption>Рождение Неонилы Доманн, 13 сентября 1873 года (запись № 37). Родители — зубной врач Эдуард Васильевич Доманн и Ольга Ипполитовна; крёстные — Георгий и Леонила Фланден.<\/figcaption><\/figure>"}, "margarita": {"title": "Маргарита Николаевна Зенгер", "years": "родилась 1-го числа (скорее всего, августа) 1906 года", "status": "doc", "statusLabel": "Подтверждено церковной книгой", "body": "<p>Запись № 34 в метрической книге 1906 года: Маргарита родилась <strong>1-го числа<\/strong>, крещена <strong>20-го<\/strong>. На следующей странице стоит итог «родившихся в Августе месяце», а книга ведётся по дням крещения (ребёнок, родившийся 31-го и крещённый 1-го, стоит уже под сентябрём), — значит, крестили её 20 августа. Месяц рождения в записи не указан: скорее всего, она родилась 1 августа (14 августа по новому стилю), но более ранний месяц исключить нельзя.<\/p><p>Отец — «Клинского уезда директор фабрики товарищества русской мануфактуры ковровых изделий, потомственный дворянин Николай Леонидович Зенгер», мать — Леонилла Эдуардовна. Крёстные — дядя Борис Леонидович Зенгер и бабушка Ольга Ипполитовна Доманн. Крестил священник Иоанн Голиков.<\/p><p>В апреле 1914 года Маргарита, которой было семь или восемь лет, — крёстная крестьянской девочки Антонины (по описи архива — книга церкви села Козлово): «города Москвы дочь умершего потомственного дворянина Николая Леонидовича Зенгера … Маргарита Николаева Зенгер».<\/p><p>В ноябре 1914 года вдова Николая Леонидовича — «потомственная дворянка вдова Леонила Эдуардова Зенгер» — крёстная у сына Александра Эдуардовича Доманна, по отчеству и званию отца — её брата.<\/p><p>На полях записей о рождении Маргариты и её брата Николая есть пометка сокращениями: «по отн. № 3319 М. Дв. Деп. Собр. 3 дек. 1914» — то есть по запросу Московского дворянского депутатского собрания от 3 декабря 1914 года об этих записях выдавались сведения. В дворянской книге, вышедшей в 1914 году, из детей Николая Леонидовича названы только Людмила и Борис. Дело собрания о Зенгерах может храниться в Центральном государственном архиве Москвы.<\/p><p>Маргарита по рождению — потомственная дворянка. Дворянство передавалось только по мужской линии, а в ноябре 1917 года сословия были упразднены, поэтому дворянство через неё детям не переходило.<\/p><figure><button type=\"button\" class=\"scan\" data-full=\"img/20.jpg\" aria-label=\"Увеличить документ\"><img src=\"img/20_s.jpg\" width=\"760\" height=\"590\" loading=\"lazy\" alt=\"\"><\/button><figcaption>Рождение Маргариты Николаевны Зенгер, 1906 год, запись № 34: родилась 1-го, крещена 20-го. На полях — пометка «по отн. … М. Дв. Деп. Собр. 3 дек. 1914».<\/figcaption><\/figure><figure><button type=\"button\" class=\"scan\" data-full=\"img/21.jpg\" aria-label=\"Увеличить документ\"><img src=\"img/21_s.jpg\" width=\"760\" height=\"594\" loading=\"lazy\" alt=\"\"><\/button><figcaption>Следующая страница той же книги: «Итого родившихся в Августе месяце…» — Маргариту крестили в августе.<\/figcaption><\/figure><figure><button type=\"button\" class=\"scan\" data-full=\"img/22.jpg\" aria-label=\"Увеличить документ\"><img src=\"img/22_s.jpg\" width=\"760\" height=\"632\" loading=\"lazy\" alt=\"\"><\/button><figcaption>Апрель 1914 года, запись № 39: крёстная — «дочь умершего потомственного дворянина Николая Леонидовича Зенгера … Маргарита Николаева Зенгер».<\/figcaption><\/figure><figure><button type=\"button\" class=\"scan\" data-full=\"img/23.jpg\" aria-label=\"Увеличить документ\"><img src=\"img/23_s.jpg\" width=\"760\" height=\"618\" loading=\"lazy\" alt=\"\"><\/button><figcaption>1914 год, запись № 165: отец младенца — «сын надворного советника Александр Эдуардов Доманн»; крёстные — «личный почётный гражданин Константин Иванов Крутицкий и потомственная дворянка вдова Леонила Эдуардова Зенгер».<\/figcaption><\/figure><section class=\"sub\"><h3>Брат Маргариты — Николай Николаевич Зенгер (1905)<\/h3><p>Родился 5-го, крещён 21-го числа; месяц и год на листе не вписаны, 1905 год — по описи архива. Крестил священник Иоанн Голиков. Крёстные — «сын московского надворного советника Александр Эдуардович» и Стефанида Эдуардовна Крутицкая — брат и сестра матери.<\/p><\/section><section class=\"sub\"><h3>Николай Николаевич Зенгер в «Подвиге народа»<\/h3><p class=\"sub-years\">вероятно, брат Маргариты <span class=\"mark mark-pub\">По печатному источнику<\/span><\/p><p>В базе «Подвиг народа» есть наградная карточка Николая Николаевича Зенгера, 1905 года рождения, уроженца села Козлово Московской области: инженер-полковник, в армии с 1941 года; медали «За победу над Германией» (1945), «За боевые заслуги» (1950), орден Красной Звезды (1954). Есть и отдельная запись, без даты и года рождения, на инженер-майора Николая Николаевича Зенгера из Военно-воздушной академии имени Жуковского. Совпадают имя, отчество и год рождения, а Козлово — село, где служил крестивший брата Маргариты священник; поэтому, вероятно, это он.<\/p><figure><button type=\"button\" class=\"scan\" data-full=\"img/24.jpg\" aria-label=\"Увеличить документ\"><img src=\"img/24_s.jpg\" width=\"760\" height=\"632\" loading=\"lazy\" alt=\"\"><\/button><figcaption>Рождение Николая Николаевича Зенгера, 1905 год (запись № 9): «Московский дворянин Николай Леонидович Зенгер и законная жена его Леонилла Эдуардовна».<\/figcaption><\/figure><\/section>"}, "borisovy": {"title": "Борисовы", "years": "документами пока не подтверждено", "status": "fam", "statusLabel": "По семейному древу и памяти семьи", "body": "<p><strong>По семейному древу<\/strong> муж Маргариты Николаевны — Александр Васильевич Борисов, их дети — Нина и Юрий. Годы жизни и подробности древа ещё предстоит прочитать по фотографиям самого древа.<\/p><p><strong>По рассказу семьи:<\/strong> Юрий и Нина родились и жили в Москве с родителями. Семья была состоятельной; по семейному преданию, её «раскулачили», и она уехала на Урал начинать с нуля. Дедушка Юра был женат на Нелли; их дети — Максим и Наталья; дети Максима — Анна и Дарья.<\/p><p><strong>Бабушка Нина<\/strong> — сестра дедушки Юры, то есть Дарье двоюродная бабушка. Она много лет собирала сведения о предках, и семейное древо, по всей видимости, её работа. Она жила в Екатеринбурге; у неё был сын, у него есть дети и внуки.<\/p><p><strong>Что проверено.<\/strong> В базе репрессированных «Открытый список» нет ни Зенгеров этой ветви, ни Доманнов; Александра Васильевича Борисова без года рождения опознать нельзя — однофамильцев много. В адресных книгах «Вся Москва» 1923–1930 годов нет ни Маргариты, ни Леониллы Зенгер. Александров Васильевичей Борисовых в книгах 1910–1917 годов несколько, и связать кого-либо из них с Маргаритой нельзя.<\/p><p><strong>Главный открытый вопрос<\/strong> — документ о том, что мать дедушки Юры — Маргарита Николаевна Зенгер. Пока это известно только из семейного древа.<\/p>"}, "boris": {"title": "Борис Леонидович Зенгер и Анна Александровна Оленина", "years": "венчание 9 января 1908 года", "status": "doc", "statusLabel": "Подтверждено церковной книгой", "body": "<p><strong>9 января 1908 года<\/strong> «запасный младший унтер-офицер, из дворян Борис Леонидович Зенгер», 30 лет, брат прапрадеда Николая (Дарье — двоюродный прапрадед), обвенчался с «графиней, вдовой действительного статского советника Анной Александровной Барановой», 34 лет, вторым браком. Дворянская книга 1914 года называет её девичью фамилию: «Ж. с 1908 дочь д. ст. сов. Анна Алекс. Оленина, в 1 бр. за гр. Никол. Павл. Барановым». Для Дарьи это родство через браки, а не кровное.<\/p><figure><button type=\"button\" class=\"scan\" data-full=\"img/25.jpg\" aria-label=\"Увеличить документ\"><img src=\"img/25_s.jpg\" width=\"760\" height=\"607\" loading=\"lazy\" alt=\"\"><\/button><figcaption>Венчание Бориса Леонидовича Зенгера и графини Анны Александровны Барановой, 9 января 1908 года (запись № 1).<\/figcaption><\/figure>"}, "moskva": {"title": "Москва 1910–1917 по адресным книгам", "years": "адресные книги 1910–1917 годов", "status": "pub", "statusLabel": "По печатному источнику", "body": "<p>С 1910 по 1917 год «Зенгер Анастасия Лукинична, вдова» записана на Большой Полянке, в собственном доме (в 1911–1912 годах — д. 7, в 1913–1917 — д. 5). Борис Леонидович в 1910–1911 и 1914–1916 годах записан там же, в 1912–1913 и 1917 годах — в Николо-Песковском переулке; в 1910–1912 годах рядом с ним — «Анна Александровна». Ипполит Эдуардович Доманн — зубной врач на Тверском бульваре; Ольга Ипполитовна Доманн в 1914–1917 годах живёт на 3-й Мещанской, 22, вместе с Софьей Эдуардовной (известна только по адресной книге; по отчеству — вероятно, ещё одна дочь). В 1917 году в книге есть «Зенгер Л. Э., Сущевская, 16» — вероятно, Леонилла Эдуардовна.<\/p>"}}</script>
+<script>
+(function () {
+  var cards = JSON.parse(document.getElementById('cards').textContent);
+  var card = document.getElementById('card');
+  var zoom = document.getElementById('zoom');
+  var zoomImg = document.getElementById('zoom-img');
+  var viewCard = document.getElementById('view-card');
+  var viewAdd = document.getElementById('view-add');
+  var foot = document.getElementById('card-foot');
+  var scroll = document.getElementById('card-scroll');
+  var ZOOM_STEPS = [100, 200, 300];
+  var zoomStep = 0;
+  var steppedIn = 0;
+  var shownId = null;
+  var cardScroll = 0;
+
+  function parse() {
+    var parts = decodeURIComponent(location.hash.slice(1)).split('/');
+    if (!cards[parts[0]]) return null;
+    return { id: parts[0], view: parts[1] || '' };
+  }
+
+  function setZoom(step) {
+    zoomStep = Math.max(0, Math.min(ZOOM_STEPS.length - 1, step));
+    zoomImg.style.width = ZOOM_STEPS[zoomStep] + '%';
+    document.getElementById('zoom-out').disabled = zoomStep === 0;
+    document.getElementById('zoom-in').disabled = zoomStep === ZOOM_STEPS.length - 1;
+  }
+
+  function show() {
+    var where = parse();
+    if (!where) {
+      if (zoom.open) zoom.close();
+      if (card.open) card.close();
+      shownId = null;
+      steppedIn = 0;
+      return;
+    }
+    var data = cards[where.id];
+    if (shownId !== where.id) {
+      document.getElementById('card-title').textContent = data.title;
+      document.getElementById('card-years').textContent = data.years;
+      var mark = document.getElementById('card-mark');
+      mark.textContent = data.statusLabel;
+      mark.className = 'mark mark-' + data.status;
+      document.getElementById('card-body').innerHTML = data.body;
+      document.getElementById('add-about').textContent = data.title;
+      document.getElementById('add-link').href = '#' + where.id + '/add';
+      document.getElementById('add-sent').hidden = true;
+      shownId = where.id;
+      viewAdd.hidden = true;
+      cardScroll = 0;
+      scroll.scrollTop = 0;
+    }
+    var adding = where.view === 'add';
+    var wasAdding = !viewAdd.hidden;
+    viewCard.hidden = adding;
+    viewAdd.hidden = !adding;
+    foot.hidden = adding;
+    if (!card.open) card.showModal();
+    if (adding && !wasAdding) {
+      cardScroll = scroll.scrollTop;
+      scroll.scrollTop = 0;
+    } else if (!adding && wasAdding) {
+      scroll.scrollTop = cardScroll;
+    }
+    var scan = where.view.indexOf('doc') === 0 ? viewCard.querySelectorAll('.scan')[+where.view.slice(3)] : null;
+    if (scan) {
+      zoomImg.src = scan.getAttribute('data-full');
+      setZoom(0);
+      if (!zoom.open) zoom.showModal();
+      document.getElementById('zoom-view').scrollTo(0, 0);
+    } else if (zoom.open) {
+      zoom.close();
+    }
+  }
+
+  function go(hash) {
+    steppedIn += 1;
+    location.hash = hash;
+  }
+
+  function back() {
+    if (steppedIn > 0) {
+      steppedIn -= 1;
+      history.back();
+    } else {
+      var where = parse();
+      var up = where && where.view ? '#' + where.id : '';
+      history.replaceState(null, '', location.pathname + location.search + up);
+      show();
+    }
+  }
+
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest('a[href^="#"]');
+    if (link && cards[link.getAttribute('href').slice(1).split('/')[0]]) {
+      e.preventDefault();
+      go(link.getAttribute('href'));
+      return;
+    }
+    var scan = e.target.closest('.scan');
+    if (scan) {
+      var all = Array.prototype.slice.call(viewCard.querySelectorAll('.scan'));
+      go('#' + shownId + '/doc' + all.indexOf(scan));
+      return;
+    }
+    if (e.target.closest('[data-close]')) back();
+    if (e.target === card) back();
+  });
+
+  [card, zoom].forEach(function (d) {
+    d.addEventListener('cancel', function (e) { e.preventDefault(); back(); });
+  });
+  document.getElementById('zoom-in').addEventListener('click', function () { setZoom(zoomStep + 1); });
+  document.getElementById('zoom-out').addEventListener('click', function () { setZoom(zoomStep - 1); });
+  viewAdd.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var sent = document.getElementById('add-sent');
+    sent.hidden = false;
+    sent.scrollIntoView({ block: 'nearest' });
+  });
+  document.getElementById('f-photo').addEventListener('change', function () {
+    var names = Array.prototype.map.call(this.files, function (f) { return f.name; });
+    var list = document.getElementById('file-list');
+    list.textContent = 'Выбрано: ' + names.join(', ');
+    list.hidden = names.length === 0;
+  });
+  window.addEventListener('hashchange', show);
+  show();
+})();
+</script>
+</body>
+</html>
